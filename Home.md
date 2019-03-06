@@ -1,4 +1,4 @@
-## phpunit8で動くdbunit(5.x)を開発のしかた
+## phpunit8で動くdbunit(5.x)の開発のしかた
 - dbunit開発用 == プロジェクトA
 - 依存解決テスト用 == プロジェクトB
 
