@@ -72,11 +72,9 @@ phpunit/phpunit                    8.0.4   The PHP Unit Testing framework.
 
 Add repository to composer.json
 ```json
-{
-    "repositories": [
-        { "type": "vcs", "url": "https://github.com/iamapen/dbunit" }
-    ]
-}
+"repositories": [
+    { "type": "vcs", "url": "https://github.com/iamapen/dbunit" }
+]
 ```
 
 Install this.
